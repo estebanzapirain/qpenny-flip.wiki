@@ -13,4 +13,4 @@ La dificultad es que existe una banda prohibida en el centro de la pantalla en l
 
 A su vez, existe un power-up (representando la compuerta Hadamard) que brinda invencibilidad al jugador, ya que garantiza que todas las monedas llegarán al fondo de color negro. El power-up provoca que la moneda cambie a un estado de superposición (mitad blanco, mitad negro) en los límites de la zona prohibida.
 
-![](https://commons.wikimedia.org/wiki/File:Q_Penny_Flip_coin_path_cases.png)
+![](https://upload.wikimedia.org/wikipedia/commons/c/cd/Q_Penny_Flip_coin_path_cases.png)
