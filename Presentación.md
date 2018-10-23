@@ -1,4 +1,4 @@
-# Introducción
+## Introducción
 
 QPennyFlip (QPF) es un Serious Game orientado a mejorar la comprensión de los principios de la mecánica cuántica, en particular el principio de superposición.
 
