@@ -12,3 +12,5 @@ QPF transporta la dinámica de este juego teórico a un formato de videojuego. E
 La dificultad es que existe una banda prohibida en el centro de la pantalla en la que los toques del jugador no tienen efecto sobre la moneda, pero otro jugador (la CPU o un jugador Nº2) puede invertir la moneda y desconcertar al jugador Nº1.
 
 A su vez, existe un power-up (representando la compuerta Hadamard) que brinda invencibilidad al jugador, ya que garantiza que todas las monedas llegarán al fondo de color negro. El power-up provoca que la moneda cambie a un estado de superposición (mitad blanco, mitad negro) en los límites de la zona prohibida.
+
+![](https://commons.wikimedia.org/wiki/File:Q_Penny_Flip_coin_path_cases.png)
